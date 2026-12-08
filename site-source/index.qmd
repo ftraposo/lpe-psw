@@ -27,7 +27,7 @@ description: "An early career workshop bringing together political economy and p
       <div class="hero-content">
         <span class="eyebrow on-ink">Second Edition &middot; Early Career Workshop</span>
         <h1>Political Economy &amp; Political Science <em>Early Career Workshop</em></h1>
-        <p class="lede">A one-day workshop bringing together early career researchers working across political economy and political science — now jointly hosted by LSE, UCL, and Cambridge. We intend to run the workshop in the second term of next year, and are currently in the process of securing funding — keep your eyes peeled for updates. If you'd like to be notified once details are confirmed, please <a href="mailto:f.torres-raposo@ucl.ac.uk?subject=Early%20Career%20Workshop">contact us</a>.</p>
+        <p class="lede">A one-day workshop bringing together early career researchers working across political economy and political science — now jointly hosted by LSE, UCL, and Cambridge. The second edition will be held on <strong>Thursday 25 February 2027</strong> at University College London (UCL). The call for papers is now open: please <a href="https://forms.gle/P3E7c1vTbbS9RZDN6" target="_blank" rel="noopener">submit your paper</a> by Monday 11 January 2027, 23:59 UK time.</p>
 
         <div class="host-row">
           <span class="host-chip">LSE</span>
@@ -36,14 +36,15 @@ description: "An early career workshop bringing together political economy and p
         </div>
 
         <div class="hero-meta">
-          <div><span>Date</span><strong>TBA</strong></div>
-          <div><span>Venue</span><strong>TBA</strong></div>
-          <div><span>Submission deadline</span><strong>TBA</strong></div>
+          <div><span>Date</span><strong>Thu 25 Feb 2027, 12.45pm–6pm</strong></div>
+          <div><span>Venue</span><strong>UCL, London</strong></div>
+          <div><span>Submission deadline</span><strong>Mon 11 Jan 2027, 23:59 UK</strong></div>
           <div><span>Format</span><strong>In person</strong></div>
         </div>
 
         <div class="btn-row">
-          <a href="#cfp" class="btn btn-primary">Read the Call for Papers</a>
+          <a href="https://forms.gle/P3E7c1vTbbS9RZDN6" class="btn btn-primary" target="_blank" rel="noopener">Submit a paper</a>
+          <a href="#cfp" class="btn btn-ghost">Read the Call for Papers</a>
           <a href="#past-edition" class="btn btn-ghost">See the first edition</a>
           <a href="#contact" class="btn btn-ghost">Contact organizers</a>
         </div>
@@ -96,7 +97,7 @@ description: "An early career workshop bringing together political economy and p
       <div>
         <p class="about-lead">The workshop gives PhD candidates and early career researchers a focused, low-stakes setting to present ongoing work and receive detailed feedback.</p>
         <p class="body-text">Launched at LSE in January 2026, the workshop returns for a second edition — now organized jointly with UCL and Cambridge. Each paper is paired with a discussant from a different institution, encouraging cross-institutional feedback and building a wider network among early career political economy and political science researchers.</p>
-        <p class="body-text placeholder" style="margin-top:16px;">[Placeholder: note who the workshop is for — e.g. PhD students and postdocs within a certain number of years of their viva/defense, across LSE, UCL, Cambridge, and other UK institutions.]</p>
+        <p class="body-text" style="margin-top:16px;">The workshop supports the research of early-career scholars based in the UK, including PhD students, postdocs, and newly appointed assistant professors.</p>
       </div>
     </div>
   </section>
@@ -106,7 +107,7 @@ description: "An early career workshop bringing together political economy and p
     <div class="wrap">
       <span class="eyebrow">Scope</span>
       <h2>Topics we welcome</h2>
-      <p class="body-text">The workshop welcomes theoretical, empirical, and methodological contributions.</p>
+      <p class="body-text">We welcome quantitative and formal theory papers from all sub-fields of Political Economy, Public Policy/Public Administration, and Political Science.</p>
 
       <div class="theme-grid">
         <div class="theme-card">
@@ -148,24 +149,25 @@ description: "An early career workshop bringing together political economy and p
     <div class="wrap">
       <span class="eyebrow on-ink">Call for Papers</span>
       <h2>Submit your work</h2>
-      <p class="body-text placeholder">[Placeholder: one or two sentences on what kind of papers you're looking for — completed papers, works in progress, pre-registrations, or extended abstracts.]</p>
+      <p class="body-text">We invite quantitative and formal theory papers from all sub-fields of Political Economy, Public Policy/Public Administration, and Political Science. Pre-analysis plans are also welcome for feedback before implementation. Please complete the <a href="https://forms.gle/P3E7c1vTbbS9RZDN6" target="_blank" rel="noopener">submission form</a> by <strong>Monday 11 January 2027, 23:59 UK time</strong>.</p>
 
       <div class="cfp-grid">
         <ul class="cfp-list">
-          <li><span class="mark">01</span> Submit an extended abstract (500–1000 words) or a full draft paper.</li>
-          <li><span class="mark">02</span> Open to PhD candidates and researchers within <span class="placeholder">[X years]</span> of completing their PhD.</li>
-          <li><span class="mark">03</span> A limited number of travel bursaries are available — see submission form.</li>
-          <li><span class="mark">04</span> Each accepted paper is assigned a discussant and allocated <span class="placeholder">[e.g. 45 minutes]</span> for presentation and discussion.</li>
+          <li><span class="mark">01</span> Open to UK-based early-career scholars: PhD students, postdocs, and newly appointed assistant professors.</li>
+          <li><span class="mark">02</span> Pre-analysis plans are welcome for feedback before implementation.</li>
+          <li><span class="mark">03</span> Each paper is pre-circulated and assigned a discussant, followed by Q&amp;A.</li>
+          <li><span class="mark">04</span> Limited travel support is available for presenters travelling from outside London.</li>
         </ul>
 
         <div class="cfp-card">
           <h3>How to submit</h3>
           <ul>
-            <li>Anonymized PDF (no author names in file or metadata)</li>
-            <li>Cover email with author(s), affiliation, and abstract</li>
-            <li>One submission per author as lead presenter</li>
+            <li>Paper title</li>
+            <li>Abstract (max 300 words)</li>
+            <li>Name, institution, and career stage</li>
+            <li>A brief note on the paper's stage (e.g. work in progress)</li>
           </ul>
-          <a href="#contact" class="btn btn-primary" style="width:100%; justify-content:center;">Submit a paper</a>
+          <a href="https://forms.gle/P3E7c1vTbbS9RZDN6" class="btn btn-primary" style="width:100%; justify-content:center;" target="_blank" rel="noopener">Submit a paper</a>
         </div>
       </div>
     </div>
@@ -176,30 +178,35 @@ description: "An early career workshop bringing together political economy and p
     <div class="wrap">
       <span class="eyebrow">Timeline</span>
       <h2>Key dates</h2>
-      <p class="body-text">Mark your calendar — dates below are placeholders until confirmed.</p>
+      <p class="body-text">Mark your calendar.</p>
 
       <div class="ruler">
         <div class="ruler-line"></div>
         <div class="ruler-track">
           <div class="ruler-item">
-            <span class="date placeholder">[1 Sep 2026]</span>
-            <h4>Call opens</h4>
-            <p>Submission portal opens for abstracts and papers.</p>
-          </div>
-          <div class="ruler-item">
-            <span class="date placeholder">[3 Oct 2026]</span>
+            <span class="date">Mon 11 Jan 2027</span>
             <h4>Submission deadline</h4>
-            <p>Deadline for abstract or paper submissions.</p>
+            <p>Submission form closes at 23:59 UK time.</p>
           </div>
           <div class="ruler-item">
-            <span class="date placeholder">[31 Oct 2026]</span>
+            <span class="date">Fri 15 Jan 2027</span>
             <h4>Notifications sent</h4>
             <p>Authors notified of acceptance decisions.</p>
           </div>
           <div class="ruler-item">
-            <span class="date placeholder">[12 Dec 2026]</span>
+            <span class="date">Fri 22 Jan 2027</span>
+            <h4>Speakers confirm</h4>
+            <p>Selected speakers confirm their participation.</p>
+          </div>
+          <div class="ruler-item">
+            <span class="date">Wed 3 Feb 2027</span>
+            <h4>Draft papers due</h4>
+            <p>Drafts due for pre-circulation to discussants.</p>
+          </div>
+          <div class="ruler-item">
+            <span class="date">Thu 25 Feb 2027</span>
             <h4>Workshop day</h4>
-            <p>Full-day program with presentations and discussion.</p>
+            <p>12.45pm–6pm at UCL: presentations, discussants, and Q&amp;A.</p>
           </div>
         </div>
       </div>
@@ -213,13 +220,13 @@ description: "An early career workshop bringing together political economy and p
       <h2>Venue</h2>
       <div class="venue-box">
         <div>
-          <h3 class="placeholder">[Venue name, e.g. LSE — 32 Lincoln's Inn Fields]</h3>
-          <p class="placeholder">[Full address]</p>
-          <p class="placeholder">[Nearest stations / travel notes]</p>
+          <h3>University College London (UCL)</h3>
+          <p>Gower Street, London WC1E 6BT</p>
+          <p class="placeholder">[Room to be confirmed]</p>
         </div>
         <div>
           <h3>Getting there</h3>
-          <p class="placeholder">[Placeholder: transport notes, accessibility information, and a link to a map once the venue is confirmed.]</p>
+          <p>Nearest Underground stations: Euston Square, Warren Street, and Goodge Street. Euston and King's Cross St Pancras mainline stations are a short walk away. <a href="https://www.ucl.ac.uk/maps" target="_blank" rel="noopener">UCL maps</a>.</p>
         </div>
       </div>
     </div>
@@ -298,7 +305,7 @@ description: "An early career workshop bringing together political economy and p
     <div class="wrap">
       <span class="eyebrow">Committee</span>
       <h2>Organizers</h2>
-      <p class="body-text">The second edition's committee is growing to reflect its three host institutions — two more organizers are joining soon.</p>
+      <p class="body-text">The second edition's organising committee brings together researchers from LSE, UCL, Cambridge, and King's.</p>
       <div class="card-grid">
         <div class="person-card">
           <img class="avatar-photo" src="images/marta-antonetti.jpeg" alt="Marta Antonetti">
@@ -311,16 +318,6 @@ description: "An early career workshop bringing together political economy and p
           <p>Bennett School of Public Policy, University of Cambridge</p>
         </div>
         <div class="person-card">
-          <img class="avatar-photo" src="images/luis-cornago-bonal.jpeg" alt="Luis Cornago-Bonal">
-          <h4>Luis Cornago-Bonal</h4>
-          <p>School of Public Policy, LSE</p>
-        </div>
-        <div class="person-card">
-          <img class="avatar-photo" src="images/kun-heo.jpg" alt="Kun Heo">
-          <h4>Kun Heo</h4>
-          <p>Government Department, LSE</p>
-        </div>
-        <div class="person-card">
           <img class="avatar-photo" src="images/leo-falabella.png" alt="Leo Falabella">
           <h4>Leo Falabella</h4>
           <p>Department of Political Economy, King's College London</p>
@@ -331,14 +328,19 @@ description: "An early career workshop bringing together political economy and p
           <p>UCL — Department of Political Science</p>
         </div>
         <div class="person-card">
-          <div class="avatar">?</div>
-          <h4>TBA</h4>
-          <p>TBA</p>
+          <img class="avatar-photo" src="images/luis-soto-tamayo.jpeg" alt="Luis Soto Tamayo">
+          <h4>Luis Soto Tamayo</h4>
+          <p>UCL</p>
         </div>
         <div class="person-card">
-          <div class="avatar">?</div>
-          <h4>TBA</h4>
-          <p>TBA</p>
+          <img class="avatar-photo" src="images/verena-reidinger.jpeg" alt="Verena Reidinger">
+          <h4>Verena Reidinger</h4>
+          <p>UCL</p>
+        </div>
+        <div class="person-card">
+          <img class="avatar-photo" src="images/selma-sarenkapa.jpeg" alt="Selma Sarenkapa">
+          <h4>Selma Sarenkapa</h4>
+          <p>UCL</p>
         </div>
       </div>
     </div>
@@ -356,7 +358,7 @@ description: "An early career workshop bringing together political economy and p
       <div>
         <h5>Contact</h5>
         <ul>
-          <li><a href="mailto:placeholder@example.ac.uk" class="placeholder">[organizers@email.ac.uk]</a></li>
+          <li><a href="mailto:f.torres-raposo@ucl.ac.uk">f.torres-raposo@ucl.ac.uk</a></li>
           <li><a href="#" class="placeholder">[Twitter / X handle]</a></li>
         </ul>
       </div>
@@ -364,13 +366,14 @@ description: "An early career workshop bringing together political economy and p
         <h5>Links</h5>
         <ul>
           <li><a href="#cfp">Call for Papers</a></li>
+          <li><a href="https://forms.gle/P3E7c1vTbbS9RZDN6" target="_blank" rel="noopener">Submission form</a></li>
           <li><a href="#dates">Key dates</a></li>
           <li><a href="#past-edition">Past edition</a></li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <span>© <span class="placeholder">[2026]</span> PEPS·EC</span>
+      <span>© 2026 PEPS·EC</span>
       <span>Built for GitHub Pages</span>
     </div>
   </div>
