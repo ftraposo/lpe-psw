@@ -318,6 +318,11 @@ description: "An early career workshop bringing together political economy and p
           <p>Bennett School of Public Policy, University of Cambridge</p>
         </div>
         <div class="person-card">
+          <img class="avatar-photo" src="images/luis-cornago-bonal.jpeg" alt="Luis Cornago">
+          <h4>Luis Cornago</h4>
+          <p>CUNEF</p>
+        </div>
+        <div class="person-card">
           <img class="avatar-photo" src="images/leo-falabella.png" alt="Leo Falabella">
           <h4>Leo Falabella</h4>
           <p>Department of Political Economy, King's College London</p>
