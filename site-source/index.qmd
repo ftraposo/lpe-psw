@@ -97,7 +97,7 @@ description: "An early career workshop bringing together political economy and p
       <div>
         <p class="about-lead">The workshop gives PhD candidates and early career researchers a focused, low-stakes setting to present ongoing work and receive detailed feedback.</p>
         <p class="body-text">Launched at LSE in January 2026, the workshop returns for a second edition — now organized jointly with UCL and Cambridge. Each paper is paired with a discussant from a different institution, encouraging cross-institutional feedback and building a wider network among early career political economy and political science researchers.</p>
-        <p class="body-text" style="margin-top:16px;">The workshop supports the research of early-career scholars based in the UK, including PhD students, postdocs, and newly appointed assistant professors.</p>
+        <p class="body-text" style="margin-top:16px;">The workshop supports the research of early-career scholars, including PhD students, postdocs, and newly appointed assistant professors.</p>
       </div>
     </div>
   </section>
@@ -153,7 +153,7 @@ description: "An early career workshop bringing together political economy and p
 
       <div class="cfp-grid">
         <ul class="cfp-list">
-          <li><span class="mark">01</span> Open to UK-based early-career scholars: PhD students, postdocs, and newly appointed assistant professors.</li>
+          <li><span class="mark">01</span> Open to early-career scholars: PhD students, postdocs, and newly appointed assistant professors.</li>
           <li><span class="mark">02</span> Pre-analysis plans are welcome for feedback before implementation.</li>
           <li><span class="mark">03</span> Each paper is pre-circulated and assigned a discussant, followed by Q&amp;A.</li>
           <li><span class="mark">04</span> Limited travel support is available for presenters travelling from outside London.</li>
@@ -318,6 +318,11 @@ description: "An early career workshop bringing together political economy and p
           <p>Bennett School of Public Policy, University of Cambridge</p>
         </div>
         <div class="person-card">
+          <img class="avatar-photo" src="images/luis-cornago-bonal.jpeg" alt="Luis Cornago">
+          <h4>Luis Cornago</h4>
+          <p>CUNEF</p>
+        </div>
+        <div class="person-card">
           <img class="avatar-photo" src="images/leo-falabella.png" alt="Leo Falabella">
           <h4>Leo Falabella</h4>
           <p>Department of Political Economy, King's College London</p>
@@ -330,17 +335,17 @@ description: "An early career workshop bringing together political economy and p
         <div class="person-card">
           <img class="avatar-photo" src="images/luis-soto-tamayo.jpeg" alt="Luis Soto Tamayo">
           <h4>Luis Soto Tamayo</h4>
-          <p>UCL</p>
+          <p>Global Centre for Democratic Constitutionalism at UCL Laws</p>
         </div>
         <div class="person-card">
           <img class="avatar-photo" src="images/verena-reidinger.jpeg" alt="Verena Reidinger">
           <h4>Verena Reidinger</h4>
-          <p>UCL</p>
+          <p>UCL — Department of Political Science</p>
         </div>
         <div class="person-card">
           <img class="avatar-photo" src="images/selma-sarenkapa.jpeg" alt="Selma Sarenkapa">
           <h4>Selma Sarenkapa</h4>
-          <p>UCL</p>
+          <p>UCL — Department of Political Science</p>
         </div>
       </div>
     </div>
