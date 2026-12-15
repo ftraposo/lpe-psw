@@ -237,13 +237,13 @@ description: "An early career workshop bringing together political economy and p
   <section id="past-edition" class="section-tight">
     <div class="wrap">
       <span class="eyebrow">First Edition</span>
-      <h2>Friday 30 January — LSE</h2>
+      <h2>Friday 30 January 2026 — LSE</h2>
       <p class="body-text">The inaugural workshop was held at LSE's Centre Building. Eight early career researchers from Oxford, LSE, UCL, and King's College London presented work in progress across four sessions, each paired with a discussant from another institution.</p>
 
       <div class="edition-banner" style="margin-top:32px;">
         <div>
           <h3>LSE – Political Economy and Political Science Early Career Workshop</h3>
-          <p>Friday 30 January, 12:45 – 18:10 · LSE, Centre Building, Room CBG.4.17</p>
+          <p>Friday 30 January 2026, 12:45 – 18:10 · LSE, Centre Building, Room CBG.4.17</p>
         </div>
         <a href="images/first-edition-programme.pdf" class="btn btn-primary" target="_blank" rel="noopener">Download the full programme</a>
       </div>
