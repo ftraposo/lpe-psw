@@ -1,5 +1,5 @@
 ---
-description: "An early career workshop bringing together political economy and political science researchers, jointly hosted by LSE, UCL, and Cambridge."
+description: "An early career workshop bringing together political economy and political science researchers, jointly organised by researchers from LSE, UCL, and the University of Cambridge."
 ---
 
 ```{=html}
@@ -27,9 +27,10 @@ description: "An early career workshop bringing together political economy and p
       <div class="hero-content">
         <span class="eyebrow on-ink">Second Edition &middot; Early Career Workshop</span>
         <h1>Political Economy &amp; Political Science <em>Early Career Workshop</em></h1>
-        <p class="lede">A one-day workshop bringing together early career researchers working across political economy and political science — now jointly hosted by LSE, UCL, and Cambridge. The second edition will be held on <strong>Thursday 25 February 2027</strong> at University College London (UCL). The call for papers is now open: please <a href="https://forms.gle/P3E7c1vTbbS9RZDN6" target="_blank" rel="noopener">submit your paper</a> by Monday 11 January 2027, 23:59 UK time.</p>
+        <p class="lede">A one-day workshop bringing together early career researchers working across political economy and political science — jointly organised by researchers from LSE, UCL, and the University of Cambridge. The second edition will be held on <strong>Thursday 25 February 2027</strong> at University College London (UCL). The call for papers is now open: please <a href="https://forms.gle/P3E7c1vTbbS9RZDN6" target="_blank" rel="noopener">submit your paper</a> by Monday 11 January 2027, 23:59 UK time.</p>
 
         <div class="host-row">
+          <span style="font-family:var(--font-mono); font-size:12px; letter-spacing:0.06em; text-transform:uppercase; color:var(--paper); opacity:0.7; align-self:center;">Organisers from</span>
           <span class="host-chip">LSE</span>
           <span class="host-chip">UCL</span>
           <span class="host-chip">Cambridge</span>
@@ -96,7 +97,7 @@ description: "An early career workshop bringing together political economy and p
       </div>
       <div>
         <p class="about-lead">The workshop gives PhD candidates and early career researchers a focused, low-stakes setting to present ongoing work and receive detailed feedback.</p>
-        <p class="body-text">Launched at LSE in January 2026, the workshop returns for a second edition — now organized jointly with UCL and Cambridge. Each paper is paired with a discussant from a different institution, encouraging cross-institutional feedback and building a wider network among early career political economy and political science researchers.</p>
+        <p class="body-text">Launched at LSE in January 2026, the workshop returns for a second edition — now organised jointly by researchers from LSE, UCL, and the University of Cambridge. Each paper is paired with a discussant from a different institution, encouraging cross-institutional feedback and building a wider network among early career political economy and political science researchers.</p>
         <p class="body-text" style="margin-top:16px;">The workshop supports the research of early-career scholars, including PhD students, postdocs, and newly appointed assistant professors.</p>
       </div>
     </div>
@@ -358,7 +359,7 @@ description: "An early career workshop bringing together political economy and p
     <div class="footer-grid">
       <div>
         <span class="brand">PEPS·EC</span>
-        <p>Political Economy &amp; Political Science Early Career Workshop. An annual gathering for early career researchers, jointly hosted by LSE, UCL, and Cambridge.</p>
+        <p>Political Economy &amp; Political Science Early Career Workshop. An annual gathering for early career scholars, jointly organised by researchers from LSE, UCL, and the University of Cambridge.</p>
       </div>
       <div>
         <h5>Contact</h5>
